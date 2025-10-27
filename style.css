@@ -34,7 +34,7 @@ header, footer {
 
 #precio {
   font-size: 1.2em;
-  color: #f00808;
+  color: #333;
   margin-top: 10px;
 }
 
@@ -43,4 +43,5 @@ header, footer {
   font-size: 1.8em;
   font-weight: bold;
 }
+
 
