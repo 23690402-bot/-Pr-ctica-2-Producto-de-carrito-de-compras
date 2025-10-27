@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Producto - Carrito de Compras</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Tienda Virtual</h1>
+  </header>
+
+  <main>
+    <section class="producto">
+      <h2>Smartwatch Deportivo</h2>
+
+      <div class="galeria">
+        <img id="imagenPrincipal" src="relogfrontal.png" alt="Smartwatch vista frontal">
+        <div class="botones-img">
+          <button onclick="cambiarImagen('relogdiagonal.png')">1</button>
+          <button onclick="cambiarImagen('relogdeladocontrario.png')">2</button>
+          <button onclick="cambiarImagen('relogtrasero.png')">3</button>
+        </div>
+      </div>
+
+      <p id="descripcion">
+        Reloj inteligente con monitor de ritmo cardíaco, notificaciones y batería de larga duración.
+      </p>
+      <button onclick="mostrarDescripcion()">Mostrar descripción</button>
+      <button onclick="ocultarDescripcion()">Ocultar descripción</button>
+
+      <p id="precio">$899.00 MXN</p>
+      <button onclick="resaltarPrecio()">Resaltar precio</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Tienda Virtual - Todos los derechos reservados</p>
+  </footer>
+</body>
+</html>
