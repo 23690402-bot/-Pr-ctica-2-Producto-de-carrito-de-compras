@@ -38,10 +38,11 @@ header, footer {
   margin-top: 10px;
 }
 
-.resaltado {
+#precio.resaltado {
   color: #e63946;
   font-size: 1.8em;
   font-weight: bold;
 }
+
 
 
